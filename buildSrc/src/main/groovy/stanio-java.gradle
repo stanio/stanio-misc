@@ -25,7 +25,7 @@ javadoc {
     options.encoding = 'UTF-8'
     options.addBooleanOption('Xdoclint:all,-missing', true)
     options.addStringOption('-release', '21')
-    options.tags 'min.jdk:C:Minimum Java version:'
+    options.tags 'min.jdk:TPOS:Minimum Java version:'
 }
 
 eclipse {
