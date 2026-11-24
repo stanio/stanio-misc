@@ -14,6 +14,7 @@ import java.awt.image.*;
  * at present and could be much improved by picking the nodes to reduce more carefully 
  * (i.e. not completely at random) when I get the time.
  */
+@SuppressWarnings("unchecked")
 public class OctTreeQuantizer implements Quantizer {
 
 	/**
