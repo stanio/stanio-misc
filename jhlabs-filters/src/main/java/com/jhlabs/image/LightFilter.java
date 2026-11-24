@@ -15,6 +15,7 @@ interface ElevationMap {
 	int getHeightAt(int x, int y);
 }
 
+@SuppressWarnings("unchecked")
 public class LightFilter extends WholeImageFilter implements Serializable {
 	
 	public final static int COLORS_FROM_IMAGE = 0;
