@@ -115,6 +115,7 @@ repositories {
         url = 'https://central.sonatype.com/repository/maven-snapshots/'
         content {
             includeModule('com.github.weisj', 'jsvg')
+            snapshotsOnly()
         }
     }
 }

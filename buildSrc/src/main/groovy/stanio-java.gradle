@@ -4,7 +4,7 @@ plugins {
     id 'eclipse'
 }
 
-tasks.withType(JavaCompile) {
+tasks.withType(JavaCompile).configureEach {
     options.release = 17
     options.encoding = 'UTF-8'
     options.compilerArgs += "-Xlint:${javacLint}"
@@ -53,4 +53,7 @@ dependencies {
     testImplementation libs.assertj
     testImplementation libs.junit
     testRuntimeOnly    'org.junit.platform:junit-platform-launcher'
+
+    jacocoAgent 'org.jacoco:org.jacoco.agent:0.8.16'
+    jacocoAnt   'org.jacoco:org.jacoco.ant:0.8.16'
 }
